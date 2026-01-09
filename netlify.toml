@@ -1,0 +1,13 @@
+[build]
+command = "npx next build"
+publish = ".next"
+
+[build.processing]
+skip_processing = false
+
+[build.environment]
+NEXT_PUBLIC_SUPABASE_URL = "https://moasihybyfcnfshfokfw.supabase.co"
+NEXT_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1vYXNpaHlieWZjbmZzaGZva2Z3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjE4OTMzNTQsImV4cCI6MjA3NzQ2OTM1NH0.mCBmAdvRyorgCc_QLxcyQXEcKMqX03Sdpy7wx9CxFnQ"
+
+[[plugins]]
+package = "@netlify/plugin-nextjs"
